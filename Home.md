@@ -1,4 +1,4 @@
 Welcome to the explorviz-backend-extension-comparison wiki!
 
 ### Structure of example landscape for testing
-![](https://github.com/ExplorViz/explorviz-backend-extension-comparison/wiki/img/testAppV1.pdf)
+![](https://github.com/ExplorViz/explorviz-backend-extension-comparison/wiki/img/testAppMerged.svg)
